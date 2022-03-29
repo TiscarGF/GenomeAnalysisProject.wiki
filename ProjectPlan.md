@@ -33,5 +33,5 @@ In the following table, there are detailed the steps to realize in this project 
 | Genome annotation       | Prokka                     | Assembled genome  | Annotated genome  | 5 min    |
 | Aligner                 | BWA for single reads       | Assembled genome  | Aligned genome    | 15 min   |
 | Aligner                 | BWA for paired-end reads   | Assembled genome  | Aligned genome    | 30 min   |
-| Differential expression | Htseq for single reads     | RNA seq           | RNA seq           | 10 min   |
-| Differential expression | Htseq for paired-end reads | RNA seq           |  RNA seq          | 2 to 7 h |
+| Differential expression | Htseq for single reads     | RNA seq reads     | RNA seq           | 10 min   |
+| Differential expression | Htseq for paired-end reads | RNA seq reads     |  RNA seq          | 2 to 7 h |
