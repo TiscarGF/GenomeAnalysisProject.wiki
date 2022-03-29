@@ -28,8 +28,8 @@ Read trimming is the first operation in a sequencing data analysis pipeline that
 •	What is differential expression analysis and how is the genome and RNA sequencing data used?
 Differential expression analysis is when you have the normalised read count data and you have an experimental group with read count data for performing statistical analysis to discover quantitative changes in expression levels between groups. The genome is used to know what genes are present in the strain and which function they have and then, the RNA seq data is used to study which genes are expressed (transcribed) in different conditions and to match the transcripts with their respective genes. That allows to know which genes are differentially expressed depending on the conditions analysed.
 
-•	Why do they compare the gene expression of E. faecium growing in human serum versus a rich medium?
-Because for identifying these genes you need a control to compare and see what is unique or special when growing in serum. They can identify the differences in gene expression of E.faecium when it is growing in the rich medium vs when it is growing in serum. Those genes upregulated and/or highly expressed when growing in serum compared to the levels when growing in rich medium are probably the ones playing a role and allowing for growth in blood, and therefore, the ones that are worth investigating.
+•	Why do they compare the gene expression of _E. faecium_ growing in human serum versus a rich medium?
+Because for identifying these genes you need a control to compare and see what is unique or special when growing in serum. They can identify the differences in gene expression of _E.faecium_ when it is growing in the rich medium vs when it is growing in serum. Those genes upregulated and/or highly expressed when growing in serum compared to the levels when growing in rich medium are probably the ones playing a role and allowing for growth in blood, and therefore, the ones that are worth investigating.
 
 •	What is a transposon and how does its incorporation affect a gene (is the gene function turned on or off)?
 A transposon is a mobile genetic element that can be inserted in the genome of organisms. In this case, the incorporation of a transposon in a gene truncates the coding sequence in the gene and these gene is not functional (function off).
@@ -41,4 +41,4 @@ Genes found to be important for pathogenicity in humans were manY_2 and pyrK_2 b
 They hope that the genes identified in this study can be used as target for novel antibiotics or anti-infective techniques to treat multi-drug resistant infections of _E.faecium._
 
 •	What were the main results and conclusions of this study?
-The main results and conclusions of the study are that genes involved in nucleotide biosynthesis and carbohydrate metabolism are critical metabolic genes allowing for growth and survival of _E.faecium _ in blood, and, therefore probable therapeutic targets.
+The main results and conclusions of the study are that genes involved in nucleotide biosynthesis and carbohydrate metabolism are critical metabolic genes allowing for growth and survival of _E.faecium_ in blood, and, therefore probable therapeutic targets.
