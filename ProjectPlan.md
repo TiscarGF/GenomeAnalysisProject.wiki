@@ -35,3 +35,12 @@ In the following table, there are detailed the steps to realize in this project 
 | Differential expression count               | Htseq for paired-end reads | RNA seq                    |  RNA seq                   | 2 to 7 h                           | 21/4 |
 | Differential expression comparison          | Deseq2                     | RNA seq                    | RNA seq                    | variable                           | 27/4 |
 | Visualization                               | IGV                        | Genome                     | Genome visualization       | variable                           | 28/4 |
+<p>Project plan for extra work to accomplish extra tasks(if possible for labs 3/5, 11/5, 16/5 and 17/5):
+| Step (by order)                           | Software   | Input                                 | Output                             | Time     |
+| ----------------------------------------- | ---------- | ------------------------------------- | ---------------------------------- | -------- |
+| DNA assembly with Illumina                | Spades     | Illumina DNA trimmed reads            | Assembled contigs                  | 2 h      |
+| Assembly evaluation                       | MUMmerplot | Fasta sequences                       | Assembled genome                   | 5 min    |
+| Assembly evaluation and SNPs calling      | BCFtools   | Fasta sequences                       | Assembled genome                   | 90 min   |
+| Evaluate antibiotic resistance potential  | ResFinder  | Annotated genes related to resistance | Information about resistance genes | variable |
+| Plasmid identification by homology search | Blastn     | Plasmid genome                        | Plasmid genome                     | variable |
+| Align/mapping  in Tn seq data             | BWA        | Tn seq data                           |  Tn seq data                       | 30 min   |
