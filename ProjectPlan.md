@@ -1,10 +1,13 @@
-**Project I**: Zhang, X., de Maat, V., Guzmán Prieto, A.M. et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics 18, 893 (2017). https://doi.org/10.1186/s12864-017-4299-9
+# Projectt I: 
+<p>Zhang, X., de Maat, V., Guzmán Prieto, A.M. et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics 18, 893 (2017). https://doi.org/10.1186/s12864-017-4299-9
 
-<p>## Aim of the project
+<p>
+## Aim of the project
 
 <p>The aim of the project is to identify genes that contribute to the growth of _Enterococcus faecium_ in blood through transcriptomic profiling when the bacteria grows in serum vs when it grows in rich nutrient medium. The information provided in this analysis can help to identify targets for the development of novel therapies for multidrug resistant _E.faecium_.
 
-<p>**Data management plan scheme**
+<p>
+##Data management plan scheme
 <p> Folders (and subfolders): </p>
 <p>-Documentation
 <p>-Code
@@ -20,7 +23,7 @@
 
 ***
 
-**Project plan:**
+##Project plan:
 ***
 In the following table, there are detailed the steps to realize in this project by order (first one at the top and last step at the bottom), the software used in each step, the input and output data, the approximate time needed for each step and the lab session aimed for every step.
 
