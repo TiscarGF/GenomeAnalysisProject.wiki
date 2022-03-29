@@ -1,6 +1,9 @@
-**Data management plan scheme:**
+Article: Zhang, X., de Maat, V., Guzmán Prieto, A.M. et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics 18, 893 (2017). https://doi.org/10.1186/s12864-017-4299-9
+<p>**Aim of the project:**
+<p>The aim of the project is to identify genes that contribute to the growth of _Enterococcus faecium_ in blood through transcriptomic profiling when the bacteria grows in serum vs when it grows in rich nutrient medium. The information provided in this analysis can help to identify targets for the development of novel therapies for multidrug resistant _E.faecium_.
 ***
-
+<p>**Data management plan scheme:**
+***
 <p> Folders (and subfolders): </p>
 <p>-Documentation
 <p>-Code
