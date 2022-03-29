@@ -1,7 +1,7 @@
 **Data management plan scheme:**
 ***
 
-_Folders (and subfolders):_
+<p> _Folders (and subfolders):_ </p>
 -Documentation
 -Code
 -Notebooks
