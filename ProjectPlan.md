@@ -36,6 +36,7 @@ In the following table, there are detailed the steps to realize in this project 
 | Differential expression comparison          | Deseq2                     | RNA seq                    | RNA seq                    | variable                           | 27/4 |
 | Visualization                               | IGV                        | Genome                     | Genome visualization       | variable                           | 28/4 |
 <p>Project plan for extra work to accomplish extra tasks(if possible for labs 3/5, 11/5, 16/5 and 17/5):<\p>
+
 | Step (by order)                           | Software   | Input                                 | Output                             | Time     |
 | ----------------------------------------- | ---------- | ------------------------------------- | ---------------------------------- | -------- |
 | DNA assembly with Illumina                | Spades     | Illumina DNA trimmed reads            | Assembled contigs                  | 2 h      |
