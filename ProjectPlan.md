@@ -1,4 +1,4 @@
-## Project I: 
+## Project I 
 <p>Zhang, X., de Maat, V., Guzmán Prieto, A.M. et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics 18, 893 (2017). https://doi.org/10.1186/s12864-017-4299-9
 <p>
 ## Aim of the project:
@@ -20,7 +20,7 @@
 
 ***
 
-## Project plan:
+## Project plan
 
 ***
 
