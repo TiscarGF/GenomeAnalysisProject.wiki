@@ -48,11 +48,11 @@ In the following table, there are detailed the steps to realize in this project 
 
 <p>Project plan for extra work to accomplish extra tasks(if possible for labs 11/5, 16/5 and 17/5):<\p>
 
-| Step (by order)                           | Software   | Input                                 | Output                             | Time     |
-| ----------------------------------------- | ---------- | ------------------------------------- | ---------------------------------- | -------- |
-| DNA assembly with Illumina                | Spades     | Illumina DNA trimmed reads            | Assembled contigs                  | 2 h      |
-| Assembly evaluation                       | MUMmerplot | Fasta sequences                       | Assembled genome                   | 5 min    |
-| Assembly evaluation and SNPs calling      | BCFtools   | Fasta sequences                       | Assembled genome                   | 90 min   |
-| Evaluate antibiotic resistance potential  | ResFinder  | Annotated genes related to resistance | Information about resistance genes | variable |
-| Plasmid identification by homology search | Blastn     | Plasmid genome                        | Plasmid genome                     | variable |
-| Align/mapping  in Tn seq data             | BWA        | Tn seq data                           |  Tn seq data                       | 30 min   |
+| **    Step (by order)   **                         | **    Software   ** | **    Input   **                                               | **    Output   **                                                     | **    Time   ** | **    Done   ** |
+|----------------------------------------------------|---------------------|----------------------------------------------------------------|-----------------------------------------------------------------------|-----------------|-----------------|
+|     DNA assembly with Illumina                     |     Spades          |     Illumina DNA trimmed reads                                 |     Assembled contigs                                                 |     2 h         |                 |
+|     Assembly evaluation                            |     MUMmerplot      |     Fasta sequences(of the genome and a   reference genome)    |     Quality control file of the genome   assembly                     |     5 min       |                 |
+|     Assembly evaluation and SNPs   calling         |     BCFtools        |     Fasta sequences                                            |     Quality control file of the genome   assembly in a  vcf file      |     90 min      |                 |
+|     Evaluate antibiotic resistance   potential     |     ResFinder       |     Annotated genes related to   resistance                    |     Information about resistance genes                                |     variable    |                 |
+|     Plasmid identification by homology   search    |     Blastn          |     Plasmid genome                                             |     Plasmid genome                                                    |     variable    |                 |
+|     Align/mapping  in Tn seq data                  |     BWA             |     Tn seq reads and the aligned/mapped   genome               |      Counts file (mapped reads to the genome at   different sites)    |     30 min      |                 |
