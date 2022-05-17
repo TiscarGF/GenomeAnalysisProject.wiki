@@ -4,12 +4,12 @@
 - What is the structure of a FASTQ file?
 A FASTQ file normally uses four lines per sequence in which line 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a FASTA title line). Line 2 is the raw sequence. Line 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again. Finally, Line 4 encodes the quality values for the sequence in Line 2, and must contain the same number of symbols as letters in the sequence.
 
-- How is the quality of the data stored in the FASTQ files? How are paired reads identified?
+- How is the quality of the data stored in the FASTQ files? How are paired reads identified? The data is stored using different graph that give you different information about the quality of the reads. For a single-read run, one Read 1 (R1) FASTQ file is created for each sample per flow cell lane. For a paired-end run, one R1 and one Read 2 (R2) FASTQ file is created for each sample for each lane.
 
 - How is the quality of your data? 
 Good, before the trimming was good-regular for read1 and regular for read2 and after trimming both paired-reads had good quality.
 
-- What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+- What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses? 
 
 ## Reads preprocessing with Trimmomatic software:
 - How many reads have been discarded after trimming?
