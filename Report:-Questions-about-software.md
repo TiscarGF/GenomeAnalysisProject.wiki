@@ -12,6 +12,7 @@ problems during subsequent analyses?
 - How can this affect your future analyses and results?
 - How is the quality of your data after trimming?
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+ These commands are doing: 1) LEADING: Remove all bases with a base quality lower than 3 beginning from the 5' end; 2) TRAILING: Remove all bases with a base quality lower than 3 beginning from the 3' end; and 3) SLIDINGWINDOW means that if the average quality of 4 bases side-by-side falls below 15 trimm the read.
 
 ## Genome Assembly with Canu software:
 - What information can you get from the plots and reports given by the assembler (if you get any)?
