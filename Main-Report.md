@@ -19,16 +19,28 @@ The main steps include sequencing and analysing the genome of this strain. The s
 The article provides three different types of sequencing data: 1)Illumina HiSeq 100bp paired-end sequencing; 2)long-read sequencing using PacBio RS II SMRT technology; and 3)Nanopore MinION sequencing. Using different types of data has better performance in assembly statistics and increase the average contig length and number of large contigs. For assessing quality and preprocessing reads, I have used both the Illumina (FastQC and Trimmomatic software) and PacBio data (Canu software), while the rest of the analysis have been performed using the assembled genome from PacBio data and the RNA-sequencing data( the latter obtained using Illumina HiSeq 2500).
 
 
-## Specific steps:
+## Specific steps
 
-Trimming:
-Read trimming is the first operation in a sequencing data analysis pipeline that modifies the read sequences produced by a sequencer. It is important to know that the changes made to the raw reads may impact all the subsequent steps in the analysis pipeline. Read trimming tools remove adapter sequences and bases with low sequencing quality in order to help aligners to achieve a better read mapping result.
+**Quality control of the raw and trimmed reads**
+Check the quality control of the raw reads and after the trimming. I have used the following softwares: FastQC (Illumina reads) and Canu (PacBio reads).
+Note: Canu software does the Quality control, trimming and assembly.
 
+**Trimming (preprocessing)**
+Read trimming is the first operation in a sequencing data analysis. It modifies the raw read sequences produced by a sequencer. It is important to know that the changes made to the raw reads may impact all the subsequent steps in the analysis. Read trimming tools remove adapter sequences and bases with low sequencing quality in order to help aligners to achieve a better read mapping result. This step was done using Trimmomatic software for Illumina reads and it was integrated inside the Canu software for PacBio reads.
+
+**DNA assembly**
+This step links multiple DNA reads in the correct order and position ('assemble').
+
+**Assembly evaluation**
+This step assesses the assembly to see if there is correct and if there are gaps or errors.
 Assembly validation:
 Article: Corrected PacBio reads were assembled using the Celera assembler (v8.1) and assembled contigs were then corrected by aligning Illumina reads using BWA (v0.7.9a) with default parameters for index creation and the BWA-MEM algorithm with the –M optionfor the alignment. SAMtools were used to identify assembly errors (BCFtools are part of SAMtools). Assembly validation could be also done using Quast (produces comparisons of assemblies) or MUMmerplot (script utility that takes output from mummer, nucmer , promer or show-tiling , and converts it to a format suitable for plotting with gnuplot).
 
 Genome annotation:
-The trimmed and assembled genome sequences were annotated using Prokka (v1.10).
+Identification and labelling of all relevant features on a genome sequence. The assembled genome was annotated using Prokka (v1.10).
+
+Aligner: Mapping sequences against a large reference genome.
+Differential expression: Comparison between normalised read count data and experimental group(s) read count data to perform statistical analysis with the aim to discover quantitative changes in expression levels between groups.
 
 They find that genes found to be important for pathogenicity in humans were manY_2 and pyrK_2 because when they are affected by transposon insertion (thus, attenuated in vivo) the strains are less virulent than the parental strain in a zebrafish infection model.
 
