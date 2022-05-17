@@ -2,15 +2,29 @@
 
 ## Reads quality control with FASTQC software:
 - What is the structure of a FASTQ file?
+A FASTQ file normally uses four lines per sequence in which line 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a FASTA title line). Line 2 is the raw sequence. Line 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again. Finally, Line 4 encodes the quality values for the sequence in Line 2, and must contain the same number of symbols as letters in the sequence.
+
 - How is the quality of the data stored in the FASTQ files? How are paired reads identified?
-- How is the quality of your data?
-- What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+
+- How is the quality of your data? 
+Good, before the trimming was good-regular for read1 and regular for read2 and after trimming both paired-reads had good quality.
+
+- What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 
 ## Reads preprocessing with Trimmomatic software:
 - How many reads have been discarded after trimming?
+Input Read Pairs: 1666667 
+Both Surviving: 1666280 (99.98%) 
+Forward Only Surviving: 387 (0.02%) 
+Reverse Only Surviving: 0 (0.00%) 
+Dropped: 0 (0.00%)
+
 - How can this affect your future analyses and results?
+This can affect a lot as we are at the beginning of the analysis, and whatever happens here it will be magnified through the whole analysis. 
+
 - How is the quality of your data after trimming?
+Much better. For the paired-trimmed-reads1 the quality of all bases are in the green upper part of the graph and for read2 is the same although the quality is in general a bit lower (see results and powerpoint).
+  
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
  These commands are doing: 1) LEADING: Remove all bases with a base quality lower than 3 beginning from the 5' end; 2) TRAILING: Remove all bases with a base quality lower than 3 beginning from the 3' end; and 3) SLIDINGWINDOW means that if the average quality of 4 bases side-by-side falls below 15 trimm the read.
 
@@ -64,7 +78,6 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 
 ## Read counting with HTSeq:
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 ## Expression analyses with DESeq2 R library:
 - If your expression results differ from those in the published article, why could it be?
@@ -73,7 +86,7 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 - What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?
+
 
 
 
