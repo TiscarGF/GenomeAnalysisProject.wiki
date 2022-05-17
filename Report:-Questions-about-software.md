@@ -1,4 +1,4 @@
-# Genome Analysis report Paper I by Zhang et al 2017: RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum.
+# Genome Analysis report of Paper I by Zhang et al 2017
 
 ## Reads quality control with FASTQC software:
 - What is the structure of a FASTQ file?
