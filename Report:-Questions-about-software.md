@@ -1,7 +1,7 @@
 # Genome Analysis report Paper I by Zhang et al 2017: RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum.
 
 ## Reads quality control with FASTQC software:
--What is the structure of a FASTQ file?
+- What is the structure of a FASTQ file?
 - How is the quality of the data stored in the FASTQ files? How are paired reads identified?
 - How is the quality of your data?
 - What can generate the issues you observe in your data? Can these cause any
@@ -14,7 +14,7 @@ problems during subsequent analyses?
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
 ## Genome Assembly with Canu software:
--What information can you get from the plots and reports given by the assembler (if you get any)?
+- What information can you get from the plots and reports given by the assembler (if you get any)?
 - What intermediate steps generate informative output about the assembly?
 - How many contigs do you expect? How many do you obtain?
 - What is the difference between a ‘contig’ and a ‘unitig’?
@@ -32,7 +32,7 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 - Does that mean your assembly is bad? Why?
 
 ## Genome annotation with Prokka software:
--What types of features are detected by the software? Which ones are more reliable a priori?
+- What types of features are detected by the software? Which ones are more reliable a priori?
 - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
@@ -62,7 +62,7 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 - How are these variantes distributed along the genome?
 
 ## Read counting with HTSeq:
--What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+- What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 - In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 ## Expression analyses with DESeq2 R library:
