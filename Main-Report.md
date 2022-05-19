@@ -60,7 +60,7 @@ Read counts were done using Htseq using as input the mapped reads and the annota
 Comparison between normalised read count data and experimental groups (in my case I compared BHI vs serum). I used DESeq2 R library to do the statistical analysis with the aim to discover quantitative changes in expression levels between groups (see picture in presentation). I selected the 6 genes that had the most significant Log2ChangeFold. In my case the comparison was between BHI and serum and I got that those six genes had negative values in BHI compared to serum (meaning that they are much more expressed in serum).
 
 ### Final visualization
-Artemis and the Prokka annotated genome were used to visualize the 6 genes that were contributing to serum growth. AMong these 6 three of them were well annoatted and identified as: **purC, purL and purQ**. Those genes are inside a cluster of genes involved in purine and pyrimidine biosynthesis (see presentation).
+Artemis and the Prokka annotated genome were used to visualize the 6 genes that were contributing to serum growth. Among these six genes, three of them were well anotated and they were identified as: **purC, purL and purQ**. Those genes are inside a cluster of genes involved in purine and pyrimidine biosynthesis (see presentation).
 
 ## Conclusions
 The genes identified from the RNA-seq data (purC,purL and purQ) can be used as a target for novel antibiotics or therapeutic targets to treat multi-drug resistant infections of _E.faecium_ E745. These genes are involved in nucleotide biosynthesis allowing for growth and survival in blood. Moreover, similar results and conclusions were obtained by the original authors.
