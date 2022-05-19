@@ -8,14 +8,14 @@ Differential expression analysis allows to perform statistical analysis to see q
 
 Note: Transposons are mobile genetic elements that can be inserted in the genome. In the transposon-sequencing data the incorporation of a transposon in a gene truncates the coding sequence in the gene and these genes are not functional (function off). 
 
-### Assumptions:
+### Assumptions
 In this project, we try to imitate what they did to study this problem but I have only worked with the RNA-sed data (not the Tn-seq data). It is fair to assume that this analysis may lead to similar results and conclusions because we have been provided with the article raw data. The results may not be the same as software and versions of it might be different, including parameters and settings, and I could expect some variation because of these facts.
 
 
 ## Main steps:
 The main steps include sequencing and analysing the genome of this strain. The sequenced genome is used to know what genes are present in this strain and which function they have when comparing to a reference genome. RNA-sequencing data are used to study which genes are expressed (transcribed) in different conditions and to match the transcripts with their respective genes. That step allows to know which genes are differentially expressed depending on the conditions where the bacteria is growing and help to define which ones are involved in serum growth. This comparison between conditions and identifying genes which are more or less transcribed in the strain when growing in serum vs growing in a rich medium will help to assess whether or not they have a role that allows for growth in blood. 
 
-### Data provided and used:
+### Data provided and used
 The article provides three different types of DNA sequencing data: 1)Illumina HiSeq 100bp paired-end sequencing; 2)long-read sequencing using PacBio RS II SMRT technology; and 3)Nanopore MinION sequencing. Apart they provide RNA-seq and Tn-seq data sequenced by Illumina HiSeq. For preprocessing reads, I have used both the Illumina DNA reads (FastQC for quality control and Trimmomatic software for trimming) and PacBio DNA reads (Canu software), while the rest of the analysis have been performed using the assembled genome from PacBio DNA reads assembled with Canu and the RNA-sequencing data(the latter obtained using Illumina HiSeq 2500).
 
 
@@ -32,28 +32,35 @@ Both Illumina DNA reads had good quality before and after the trimming. The qual
 
 ### Genome assembly and evaluation
 **DNA assembly**
-This step links multiple DNA reads in the correct order and position ('assemble'): Canu software
+This step links multiple DNA reads in the correct order and position ('assemble'): Canu software.
+
 **Assembly evaluation**
 This step assesses the assembly to see quality or major errors to correct or that may lead to not having the correct assembled genome. This step was done using Quast and the report ended up in a good evaluation (see powerpoint for graphs).
 
 ### Genome annotation, synteny and visualization
 **Genome annotation**
 Identification and labelling of all relevant features on the assembled genome sequence. The assembled genome was annotated using Prokka.
+
 **Synteny** 
 The order of the genetic elements was checked using Blast comparing the annotated genome and the reference genome.
+
 **Visualization** 
 It was done using artemis comparison tool (ACT) which shown that some part of the E745 strain were inverted respecting the reference genome ("blue sand clocks") and it also shown red lines which correspond to elements that are mobile or that have moved within the genome (see powerpoint).
 
 ### Mapping, read count and differential expression
+Note: Use of three replicates per condition.
+
 **Mapping**
 Aligning RNA read sequences against the assembled genome using BWA and SAMtools.
+
 **Read count**
 Read counts were done using Htseq using as input the mapped reads and the annotated genome, which ended up in a txt file with the counts.
-**Differential expression**
-Comparison between normalised read count data and experimental groups (in my case I compared BHI vs serum). I used DESeq2 R library to do the statistical analysis with the aim to discover quantitative changes in expression levels between groups (see picture in presentation). I selected the 6 genes that had the most significant Log2ChangeFold. In my case the comparison was between BHI anad serum and I got that those six genes had negative values in BHI compared to serum (meaning that they are much more expressed in serum).
 
-### **Final visualization**
-Artemis and the Prokka annotated genome were used to visualize the 6 genes that were contributing to serum growth. AMong these 6 three of them were well annoatted and identified as: purC, purL and purQ. Those genes are inside a cluster of genes involved in purine and pyrimidine biosynthesis (see presentation).
+**Differential expression**
+Comparison between normalised read count data and experimental groups (in my case I compared BHI vs serum). I used DESeq2 R library to do the statistical analysis with the aim to discover quantitative changes in expression levels between groups (see picture in presentation). I selected the 6 genes that had the most significant Log2ChangeFold. In my case the comparison was between BHI and serum and I got that those six genes had negative values in BHI compared to serum (meaning that they are much more expressed in serum).
+
+### Final visualization
+Artemis and the Prokka annotated genome were used to visualize the 6 genes that were contributing to serum growth. AMong these 6 three of them were well annoatted and identified as: **purC, purL and purQ**. Those genes are inside a cluster of genes involved in purine and pyrimidine biosynthesis (see presentation).
 
 ## Conclusions
 The genes identified from the RNA-seq data (purC,purL and purQ) can be used as a target for novel antibiotics or therapeutic targets to treat multi-drug resistant infections of _E.faecium_ E745. These genes are involved in nucleotide biosynthesis allowing for growth and survival in blood. Moreover, similar results and conclusions were obtained by the original authors.
