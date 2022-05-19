@@ -41,12 +41,11 @@ A contig is a contiguous length of genomic sequence in which the order of bases 
 - How different do different assemblers perform for the same data?
 
 ## Assembly evaluation with Quast software:
-- What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)?
-- How does your assembly compare with the reference assembly? What can have caused the differences?
+- What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
+- Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)?
+- How does your assembly compare with the reference assembly? What can have caused the differences? Very similar to the reference. This difference can be caused by the reads we have trimmed, or how the genome has been assembled, as small errors may happen.
 - Why do you think your assembly is better/worse than the public one?
-When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
-- Is this expected?
-- Does that mean your assembly is bad? Why?
+
 
 ## Genome annotation with Prokka software:
 - What types of features are detected by the software? Which ones are more reliable a priori?
