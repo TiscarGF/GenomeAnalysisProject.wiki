@@ -32,24 +32,29 @@ Both Illumina DNA reads had good quality before and after the trimming. The qual
 
 ### Genome assembly and evaluation
 **DNA assembly**
-This step links multiple DNA reads in the correct order and position ('assemble').
-
+This step links multiple DNA reads in the correct order and position ('assemble'): Canu software
 **Assembly evaluation**
-This step assesses the assembly to see quality or major errors to correct or that may lead to not having the correct assembled genome. This step was done using Quast and the report ended upin a good evaluation (see powerpoint for graphs).
+This step assesses the assembly to see quality or major errors to correct or that may lead to not having the correct assembled genome. This step was done using Quast and the report ended up in a good evaluation (see powerpoint for graphs).
 
 ### Genome annotation, synteny and visualization
-Genome annotation:
-Identification and labelling of all relevant features on a genome sequence. The assembled genome was annotated using Prokka.
-Synteny was checked using Blast comparing the annotated genome and the reference genome.
-Finally, visualization of this was done using artemis comparison tool (ACT) which shown that some part of the E745 strain were inverted respecting the reference genome ("blue sand clocks") and it also shown red lines which correspond to elements that are mobile or that have move within the genome (see powerpoint).
+**Genome annotation**
+Identification and labelling of all relevant features on the assembled genome sequence. The assembled genome was annotated using Prokka.
+**Synteny** 
+The order of the genetic elements was checked using Blast comparing the annotated genome and the reference genome.
+**Visualization** 
+It was done using artemis comparison tool (ACT) which shown that some part of the E745 strain were inverted respecting the reference genome ("blue sand clocks") and it also shown red lines which correspond to elements that are mobile or that have moved within the genome (see powerpoint).
 
-### 
+### Mapping, read count and differential expression
+**Mapping**
+Aligning RNA read sequences against the assembled genome using BWA and SAMtools.
+**Read count**
+Read counts were done using Htseq using as input the mapped reads and the annotated genome, which ended up in a txt file with the counts.
+**Differential expression**
+Comparison between normalised read count data and experimental groups (in my case I compared BHI vs serum). I used DESeq2 R library to do the statistical analysis with the aim to discover quantitative changes in expression levels between groups (see picture in presentation). I selected the 6 genes that had the most significant Log2ChangeFold. In my case the comparison was between BHI anad serum and I got that those six genes had negative values in BHI compared to serum (meaning that they are much more expressed in serum).
 
-Aligner: Mapping sequences against a large reference genome.
-Differential expression: Comparison between normalised read count data and experimental group(s) read count data to perform statistical analysis with the aim to discover quantitative changes in expression levels between groups.
-
-They find that genes found to be important for pathogenicity in humans were manY_2 and pyrK_2 because when they are affected by transposon insertion (thus, attenuated in vivo) the strains are less virulent than the parental strain in a zebrafish infection model.
+### **Final visualization**
+Artemis and the Prokka annotated genome were used to visualize the 6 genes that were contributing to serum growth. AMong these 6 three of them were well annoatted and identified as: purC, purL and purQ. Those genes are inside a cluster of genes involved in purine and pyrimidine biosynthesis (see presentation).
 
 ## Conclusions
-The genes identified can be used as target for novel antibiotics or therapeutic targets to treat multi-drug resistant infections of _E.faecium_ E745. These genes which are involved in nucleotide biosynthesis and carbohydrate metabolism are critical metabolic genes allowing for growth and survival in blood.
+The genes identified from the RNA-seq data (purC,purL and purQ) can be used as a target for novel antibiotics or therapeutic targets to treat multi-drug resistant infections of _E.faecium_ E745. These genes are involved in nucleotide biosynthesis allowing for growth and survival in blood. Moreover, similar results and conclusions were obtained by the original authors.
 
