@@ -37,6 +37,9 @@ This step links multiple DNA reads in the correct order and position ('assemble'
 **Assembly evaluation**
 This step assesses the assembly to see quality or major errors to correct or that may lead to not having the correct assembled genome. This step was done using Quast and the report ended up in a good evaluation (see powerpoint for graphs).
 
+**Results**
+I obtained 9 contigs using PacBio reads for the genome assembly of this strain. However, in the article they obtained 15 contigs but, although they also used the PacBio reads for the genome assembly, they corrected the assembly with Illumina HiSeq 100 bp paired-end reads. So that can be an explanation why the number of contigs differ.
+
 ### Genome annotation, synteny and visualization
 **Genome annotation**
 Identification and labelling of all relevant features on the assembled genome sequence. The assembled genome was annotated using Prokka.
