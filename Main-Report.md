@@ -37,18 +37,21 @@ This step links multiple DNA reads in the correct order and position ('assemble'
 **Assembly evaluation**
 This step assesses the assembly to see quality or major errors to correct or that may lead to not having the correct assembled genome. This step was done using Quast and the report ended up in a good evaluation (see powerpoint for graphs).
 
-**Results**
-I obtained 9 contigs using PacBio reads for the genome assembly of this strain. However, in the article they obtained 15 contigs but, although they also used the PacBio reads for the genome assembly, they corrected the assembly with Illumina HiSeq 100 bp paired-end reads and refined them with MinION 2D reads. So that can be an explanation why the number of contigs differ. Moreover, they used the Celera assembler but this one is not longer maintained) and while I used Canu (that is a fork of the Celera assembler and the one that is recommended now).
+***Results***
+I obtained 9 contigs using PacBio reads for the genome assembly of this strain. However, in the article they obtained 15 contigs but, although they also used the PacBio reads for the genome assembly, they corrected the assembly with Illumina HiSeq 100 bp paired-end reads and refined them with MinION 2D reads. So, the different ways can be an explanation why the number of contigs differ. Moreover, they used the Celera assembler (that is not longer maintained) and I used Canu (that is a fork of the Celera assembler and the one that is recommended now for assembling genomes using PacBio reads).
 
 ### Genome annotation, synteny and visualization
 **Genome annotation**
 Identification and labelling of all relevant features on the assembled genome sequence. The assembled genome was annotated using Prokka.
 
 **Synteny** 
-The order of the genetic elements was checked using Blast comparing the annotated genome and the reference genome.
+The order of the genetic elements was checked using Blast comparing the annotated genome and the reference genome. 
 
 **Visualization** 
-It was done using artemis comparison tool (ACT) which shown that some part of the E745 strain were inverted respecting the reference genome ("blue sand clocks") and it also shown red lines which correspond to elements that are mobile or that have moved within the genome (see powerpoint).
+It was done using artemis comparison tool (ACT). The red and blue bands represent the forward and reverse matches, respectively. 
+
+***Results*** Compared to the referece genome of the species, I could see that our strain E745 strain has two (reverse matches in blue) inverted a big areas of the genome, one smaller and another one much bigger (in the visualization it corresponded to the areas painted like a blue sand clock). Moreover, there were many red lines that corresponded to (forward matches) elements that are oriented in the same way although some of them are located in different areas of the genome and it can be assumed that are mobile elements or elements that have been moved within the genome.
+About the annotation, in the article the full annotation was publicly available in NCBI Genbank under accession CP014529 and it showed 3093 protein coding sequences. In my annotation, I obtained 3130 coding sequences. As we used the reference genome for annotation, it could be that new coding sequences have been annotated since the strain E745 was annotated in this article and, now, when I have done the annotation, it can find more coding sequences. Moreover, in the article they using the Prokka version 1.10 while now I have used the Prokka version 1.45.
 
 ### Mapping, read count and differential expression
 Note: Use of three replicates per condition.
